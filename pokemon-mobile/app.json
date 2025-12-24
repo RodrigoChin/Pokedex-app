@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "pokemon-mobile",
+    "slug": "pokemon-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icons/pokedex-icon.png",
+    "scheme": "pokemonmobile",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#CC0000",
+        "foregroundImage": "./assets/icons/pokedex-icon.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.pokemonmobile"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/icons/pokedex-icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icons/pokedex-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#0d1520",
+          "dark": {
+            "backgroundColor": "#0d1520"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
