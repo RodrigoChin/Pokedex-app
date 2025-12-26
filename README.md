@@ -268,8 +268,11 @@ Abierto para uso educativo y personal. PokeAPI es de código abierto.
 ##  API
 
 **PokeAPI v2**: https://pokeapi.co/api/v2/
-- Endpoint: `/pokemon?limit=20`
-- Datos incluidos: imagen, tipos, altura, peso, ID
+- **Endpoint lista**: `/pokemon?limit={generationCount}&offset={startId-1}`
+- **Endpoint detalle**: `/pokemon/{id}` o `/pokemon/{name}`
+- **Datos obtenidos**: ID, nombre, imagen, tipos, altura, peso, stats, habilidades, movimientos, formas, experiencia base
+- **Generaciones**: Carga dinámicamente 9 generaciones (151 a 1025 Pokémon totales)
+- **Optimización**: Primer request obtiene lista, segundo request obtiene detalles de cada Pokémon
 
 ##  Autor
 
